@@ -1,0 +1,26 @@
+[
+  {
+    "id": "status-1",
+    "name": "未着手",
+    "color": "#94a3b8",
+    "order": 0
+  },
+  {
+    "id": "status-2",
+    "name": "進行中",
+    "color": "#3b82f6",
+    "order": 1
+  },
+  {
+    "id": "status-3",
+    "name": "完了",
+    "color": "#22c55e",
+    "order": 2
+  },
+  {
+    "id": "status-mmr0l6ap6z45158",
+    "name": "保留",
+    "color": "#ae6bff",
+    "order": 3
+  }
+]
